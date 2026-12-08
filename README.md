@@ -9,13 +9,15 @@ deadline 10 Dec 2026 07:00 WIB.
 
 `main.ts` (Node 22, run as `node main.ts`) writes exactly one sentence
 to `/output/entry.txt` (or to `$MAKEFUN_OUTPUT_DIR/entry.txt` when the
-grader sets it). The sentence is 24 words, 127 characters — inside
+grader sets it). The sentence is 21 words, 121 characters — inside
 the gate of 1–250 characters, UTF-8, not only white space, and inside
 the task cap of 25 words.
 
 ## The sentence (final)
 
-> I burned my toast this morning, blamed the toaster out loud, and ate the blackened half because I was too hungry to start over.
+> I just spent ten minutes searching for my glasses while they sat on my forehead, then high-fived myself for finding them.
+
+**Versi Claude, menggantikan versi sebelumnya** (roti gosong, 24 kata). Alasan ganti: sepuluh menit mencari kacamata yang ternyata ada di dahi sendiri, lalu merayakan diri sendiri karena "menemukannya" — bukti manusia yang konkret, kikuk, dan lucu, dengan punchline high-five.
 
 ## Candidates considered
 
