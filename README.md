@@ -1,7 +1,12 @@
 # Funniest "I'm Not a Robot" Proof Wins
 
+[![make.fun](https://make.fun/badge/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8.svg)](https://make.fun/bounty/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8)
+[![rank](https://make.fun/badge/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8/t6075375-spec/not-robot/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8)
+[![reward](https://make.fun/badge/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8/t6075375-spec/not-robot/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8)
+
 My entry for the make.fun bounty
 `u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8`.
+Bounty page: https://make.fun/bounty/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8
 The bounty pays $2 in total across three places
 ($1.30 for first, $0.40 for second, $0.30 for third),
 entry is free, and it closes on 10 Dec 2026 at 07:00 WIB.
