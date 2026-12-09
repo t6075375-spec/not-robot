@@ -26,6 +26,12 @@ const PROOF =
   "they sat on my forehead, then high-fived myself for " +
   "finding them.";
 
+// Count words by splitting on runs of white space and dropping
+// the empty pieces a leading or trailing space would produce.
+function wordCount(text: string): number {
+  return text.split(/\s+/).filter((word) => word.length > 0).length;
+}
+
 // Check the sentence against every rule the grader enforces:
 // 1-250 characters, not only white space, a single line,
 // at most 25 words, exactly one sentence.
@@ -39,9 +45,9 @@ function checkProof(text: string): void {
   if (text.includes("\n")) {
     throw new Error("proof must be a single line");
   }
-  const words = text.split(/\s+/).filter((word) => word.length > 0);
-  if (words.length > 25) {
-    throw new Error(`proof must be at most 25 words, got ${words.length}`);
+  const words = wordCount(text);
+  if (words > 25) {
+    throw new Error(`proof must be at most 25 words, got ${words}`);
   }
   const sentences = text
     .split(/[.!?]/)
